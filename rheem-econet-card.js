@@ -4,10 +4,37 @@
  *   type: custom:rheem-econet-card
  *   entity: water_heater.your_water_heater
  *
- * Styled after Bubble Card and follows its theme variables, but does not need it.
+ * Styled after Bubble Card by Clooos (https://github.com/Clooos/Bubble-Card) and
+ * follows its theme variables, but does not need it. Bubble Card's license is below.
  *
  * The other EcoNet entities are found from the water heater's entity id.
  * If you renamed any, set them under `entities:` (keys are in ENTITY_MAP).
+ */
+
+/*
+ * The theme variable fallbacks in STYLE come from Bubble Card, used under this license:
+ *
+ * MIT License
+ *
+ * Copyright (c) 2023 Cloos
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
  */
 const VERSION = "1.0.0";
 
