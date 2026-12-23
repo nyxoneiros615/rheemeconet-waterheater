@@ -59,7 +59,11 @@ The keys are `running`, `running_state`, `hot_water`, `energy`, `water`, `tank_h
 - Energy and water show "No data" when Home Assistant has no value for them.
 - The compressor reading appears only when it has a value.
 
-This project is not affiliated with Rheem.
+## Credits
+
+The look of this card is based on [Bubble Card](https://github.com/Clooos/Bubble-Card) by [Clooos](https://github.com/Clooos). The card uses Bubble Card's theme variables and a few of its CSS values, under its [MIT license](https://github.com/Clooos/Bubble-Card/blob/main/LICENSE). The license text is included at the top of `rheem-econet-card.js`.
+
+This project is not affiliated with Bubble Card or Rheem.
 
 ## License
 
